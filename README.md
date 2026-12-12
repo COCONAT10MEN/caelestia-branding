@@ -4,7 +4,7 @@
 
 # caelestia-branding
 
-[![Caelestia KDE](https://img.shields.io/badge/Caelestia_KDE-2.7.6_tested-9bd0cc?style=for-the-badge&labelColor=101418)](https://github.com/caelestia-kde/caelestia)
+[![Caelestia KDE](https://img.shields.io/badge/Caelestia_KDE-2.8.0_tested-9bd0cc?style=for-the-badge&labelColor=101418)](https://github.com/caelestia-kde/caelestia)
 [![KDE Plasma](https://img.shields.io/badge/Plasma_6-1D99F3?logo=kde&logoColor=white&style=for-the-badge&labelColor=101418)](https://kde.org/plasma-desktop)
 [![Version](https://img.shields.io/badge/Version-1.3.0-9bd0cc?style=for-the-badge&labelColor=101418)](metadata.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-9bd0cc?style=for-the-badge&labelColor=101418)](LICENSE)
@@ -12,7 +12,7 @@
 </div>
 
 > [!NOTE]
-> **Tested and working on Caelestia KDE 2.7.6 (and 2.7.5).** Other versions usually work too. When a
+> **Tested and working on Caelestia KDE 2.8.0 (and 2.7.x).** Other versions usually work too. When a
 > Caelestia update moves things around a little, the plugin adapts on its own. If it can't
 > do that safely, it switches itself off, Caelestia keeps working as stock, and it looks for a
 > fixed version right away.
@@ -27,7 +27,7 @@ The Settings window before and after. Look at the titlebar icon, the taskbar ico
 
 ## Installation
 
-**Requirements:** Caelestia KDE (tested on 2.7.5 and 2.7.6), `python3`
+**Requirements:** Caelestia KDE (tested on 2.7.5 to 2.8.0), `python3`
 
 Grab the zip from the [latest release](https://github.com/COCONAT10MEN/caelestia-branding/releases/latest), unzip it and double-click
 **Install** inside. That's it. Older versions are on the [Releases](https://github.com/COCONAT10MEN/caelestia-branding/releases) page too.
