@@ -4,15 +4,17 @@
 
 # caelestia-branding
 
-[![Caelestia KDE](https://img.shields.io/badge/Caelestia_KDE-2.8.0_tested-9bd0cc?style=for-the-badge&labelColor=101418)](https://github.com/caelestia-kde/caelestia)
+[![Caelestia KDE](https://img.shields.io/badge/Caelestia_KDE-3.0.0_tested-9bd0cc?style=for-the-badge&labelColor=101418)](https://github.com/caelestia-kde/caelestia)
 [![KDE Plasma](https://img.shields.io/badge/Plasma_6-1D99F3?logo=kde&logoColor=white&style=for-the-badge&labelColor=101418)](https://kde.org/plasma-desktop)
-[![Version](https://img.shields.io/badge/Version-1.3.0-9bd0cc?style=for-the-badge&labelColor=101418)](metadata.json)
+[![Version](https://img.shields.io/badge/Version-1.4.0-9bd0cc?style=for-the-badge&labelColor=101418)](metadata.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-9bd0cc?style=for-the-badge&labelColor=101418)](LICENSE)
 
 </div>
 
 > [!NOTE]
-> **Tested and working on Caelestia KDE 2.8.0 (and 2.7.x).** Other versions usually work too. When a
+> **✅ Tested and working on Caelestia KDE 3.0.0.** On 2.8 or older? Use [v1.3.0](https://github.com/COCONAT10MEN/caelestia-branding/releases/tag/v1.3.0).
+>
+> When a
 > Caelestia update moves things around a little, the plugin adapts on its own. If it can't
 > do that safely, it switches itself off, Caelestia keeps working as stock, and it looks for a
 > fixed version right away.
@@ -27,7 +29,7 @@ The Settings window before and after. Look at the titlebar icon, the taskbar ico
 
 ## Installation
 
-**Requirements:** Caelestia KDE (tested on 2.7.5 to 2.8.0), `python3`
+**Requirements:** Caelestia KDE 3.0.0 or newer, `python3`
 
 Grab the zip from the [latest release](https://github.com/COCONAT10MEN/caelestia-branding/releases/latest), unzip it and double-click
 **Install** inside. That's it. Older versions are on the [Releases](https://github.com/COCONAT10MEN/caelestia-branding/releases) page too.
@@ -82,8 +84,8 @@ Then remove the plugin in *Settings -> Plugins* and restart the shell.
 | --- | --- | --- |
 | Titlebar, taskbar and Alt+Tab icon of the shell's windows | noctalia-qs moon | Caelestia logo, in your theme colours |
 | App name of those windows in KDE | noctalia-qs | Caelestia |
-| *Appearance -> Nexus settings* (list, page title, search) | Nexus settings | Caelestia settings |
 | Settings window title before a page is chosen | Nexus | Caelestia |
+| The Settings card in What's New | Rebuilt Nexus Settings | Rebuilt Caelestia Settings |
 | This plugin's icon in the Plugins list | - | the themed Caelestia logo |
 
 Nothing is recreated or hard-coded:

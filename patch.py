@@ -48,42 +48,16 @@ BLOCK_RE = re.compile(
 
 # (file, exact original snippet, replacement). Snippets are whole lines.
 OPS = [
-    # Nexus settings page entry (label, section, description)
+    # What's New window: the 3.0 "Rebuilt Nexus Settings" entry
     (
-        "modules/nexus/PageCompRegistry.qml",
-        '                label: qsTr("Nexus settings")\n'
-        '                icon: "tune"\n'
-        '                section: qsTr("Nexus")\n',
-        '                label: CaelestiaBrand.rename(qsTr("Nexus settings"))\n'
-        '                icon: "tune"\n'
-        '                section: CaelestiaBrand.rename(qsTr("Nexus"))\n',
-    ),
-    (
-        "modules/nexus/PageCompRegistry.qml",
-        '                description: qsTr("Nexus window layout and subcategory side pane")\n',
-        '                description: CaelestiaBrand.rename(qsTr("Nexus window layout and subcategory side pane"))\n',
-    ),
-    # Settings search index
-    (
-        "modules/nexus/PageRowIndex.qml",
+        "modules/whatsnew/Entries.qml",
         "import QtQuick\n",
         "import QtQuick\nimport qs.services\n",
     ),
     (
-        "modules/nexus/PageRowIndex.qml",
-        '            section: qsTr("Nexus settings"),\n',
-        '            section: CaelestiaBrand.rename(qsTr("Nexus settings")),\n',
-    ),
-    # The settings page itself
-    (
-        "modules/nexus/pages/wallandstyle/NexusSettingsPage.qml",
-        "import qs.modules.nexus.common\n",
-        "import qs.modules.nexus.common\nimport qs.services\n",
-    ),
-    (
-        "modules/nexus/pages/wallandstyle/NexusSettingsPage.qml",
-        '    title: qsTr("Nexus settings")\n',
-        '    title: CaelestiaBrand.rename(qsTr("Nexus settings"))\n',
+        "modules/whatsnew/Entries.qml",
+        '            "title": qsTr("Rebuilt Nexus Settings"),\n',
+        '            "title": CaelestiaBrand.rename(qsTr("Rebuilt Nexus Settings")),\n',
     ),
     # Window title before a page is chosen
     (
@@ -95,18 +69,8 @@ OPS = [
     # it would kill the whole shell), now that its title can say Caelestia.
     (
         "modules/bar/popouts/DockContext.qml",
-        [
-            # Caelestia 2.7.6+
-            (
-                '            if (title.startsWith("Nexus") || title.toLowerCase().includes("nexus"))\n',
-                '            if (title.startsWith("Nexus") || title.toLowerCase().includes("nexus") || (CaelestiaBrand.active && title.startsWith(CaelestiaBrand.name)))\n',
-            ),
-            # Caelestia 2.7.5
-            (
-                '            return !model.toplevels.some(t => t.title && String(t.title).startsWith("Nexus"));\n',
-                '            return !model.toplevels.some(t => t.title && (String(t.title).startsWith("Nexus") || (CaelestiaBrand.active && String(t.title).startsWith(CaelestiaBrand.name))));\n',
-            ),
-        ],
+        '            if (title.startsWith("Nexus") || title.toLowerCase().includes("nexus"))\n',
+        '            if (title.startsWith("Nexus") || title.toLowerCase().includes("nexus") || (CaelestiaBrand.active && title.startsWith(CaelestiaBrand.name)))\n',
     ),
 ]
 
