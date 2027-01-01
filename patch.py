@@ -48,7 +48,7 @@ BLOCK_RE = re.compile(
 
 # (file, exact original snippet, replacement). Snippets are whole lines.
 OPS = [
-    # What's New window: the 3.0 "Rebuilt Nexus Settings" entry
+    # What's New window: the 3.0.1 "Window Corners Settings" entry
     (
         "modules/whatsnew/Entries.qml",
         "import QtQuick\n",
@@ -56,8 +56,14 @@ OPS = [
     ),
     (
         "modules/whatsnew/Entries.qml",
-        '            "title": qsTr("Rebuilt Nexus Settings"),\n',
-        '            "title": CaelestiaBrand.rename(qsTr("Rebuilt Nexus Settings")),\n',
+        '            "description": qsTr("Tune rounded window corners and outlines directly in Nexus.")\n',
+        '            "description": CaelestiaBrand.rename(qsTr("Tune rounded window corners and outlines directly in Nexus."))\n',
+    ),
+    # The settings window's name on the dock (3.0.1)
+    (
+        "services/DockManager.qml",
+        '            return qsTr("Nexus");\n',
+        '            return CaelestiaBrand.rename(qsTr("Nexus"));\n',
     ),
     # Window title before a page is chosen
     (

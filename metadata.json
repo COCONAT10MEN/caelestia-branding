@@ -3,10 +3,10 @@
   "name": "Caelestia Branding",
   "description": "Shows Caelestia's own name and theme-coloured logo on the settings app and in KDE's titlebar, taskbar and Alt+Tab, instead of the stock placeholder name and the noctalia-qs moon icon. Both are read live from Caelestia itself.",
   "icon": "icon.png",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "repository": "https://github.com/COCONAT10MEN/caelestia-branding",
-  "caelestiaTested": "3.0.0",
-  "caelestiaMinimum": "3.0.0",
+  "caelestiaTested": "3.0.1",
+  "caelestiaMinimum": "3.0.1",
   "type": "quickshell",
   "ui": "main.qml",
   "author": {
